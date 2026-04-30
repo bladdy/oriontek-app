@@ -1,0 +1,83 @@
+## Build results
+bin/
+obj/
+out/
+
+## Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Rider / VS Code
+.idea/
+.vscode/
+
+## Logs
+*.log
+
+## OS files
+.DS_Store
+Thumbs.db
+
+## .NET Core
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+## ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+## Entity Framework
+*.mdf
+*.ldf
+
+## NuGet
+*.nupkg
+*.snupkg
+packages/
+.nuget/
+
+## Publish output
+publish/
+wwwroot/dist/
+wwwroot/build/
+
+## App settings (opcional si tienes secretos)
+appsettings.Development.json
+appsettings.Local.json
+secrets.json
+
+## User-specific files
+*.rsuser
+
+## Test results
+TestResults/
+
+## Coverage
+coverage/
+*.coverage
+*.coveragexml
+
+## Resharper
+_ReSharper*/
+*.DotSettings.user
+
+## Dotnet tools
+.dotnet/
+
+## Azure
+*.publishsettings
+
+## Docker
+docker-compose.override.yml
+
+## Node (si tienes frontend dentro del proyecto)
+node_modules/
+dist/
+build/
+
+## Temporary files
+*.tmp
+*.temp
